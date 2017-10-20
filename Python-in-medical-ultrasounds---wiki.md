@@ -7,5 +7,5 @@ Sequences of plane waves are emitted by an ultrasound array in a soft biological
 
 Applying this beamforming process on ultrasonic echoes on the Creatis dataset outputs the following images: 
 
-
+![](https://github.com/pgarapon/pymus/blob/master/data/test/PW_image_phantom1.png)
 
